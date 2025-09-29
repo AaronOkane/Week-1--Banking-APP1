@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BankingApp", "BankingApp\BankingApp.csproj", "{9043B06D-7852-4AF3-839A-D8B8A41B498C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9043B06D-7852-4AF3-839A-D8B8A41B498C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9043B06D-7852-4AF3-839A-D8B8A41B498C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9043B06D-7852-4AF3-839A-D8B8A41B498C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9043B06D-7852-4AF3-839A-D8B8A41B498C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {53244BBF-9523-4E1C-B756-97D9BD43E90F}
+	EndGlobalSection
+EndGlobal
